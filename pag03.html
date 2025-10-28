@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./pag03.css">
+</head>
+<body>
+    <nav>
+        <a href="./index.html" class="desafio">pagina inicial</a>
+        <a href="./pag02.html" class="desafio">Algoritmo 1</a>
+        <a href="./pag04.html" class="desafio">Algoritmo 3</a>
+        <a href="./pag05.html" class="desafio">Algoritmo 4</a>
+        <a href="./pag06.html" class="desafio">Algoritmo 5</a>
+    </nav>
+    <button onclick="clique()">inicia</button>
+ <script>
+  function clique(){
+let nome = prompt("Olá, seja bem-vindo! Digite seu nome:");
+let nota1 = Number(prompt("Digite a nota de HTML:"));
+let nota2 = Number(prompt("Digite a nota de CSS:"));
+let nota3 = Number(prompt("Digite a nota de javascript:"));
+let nota4 = Number(prompt("Digite a nota Git:"));
+let nota5 = Number(prompt("Digite a nota TCC:"));
+let media = (nota1 + nota2 + nota3 + nota4 + nota5) / 5;
+alert(nome + ", sua média no curso de Desenvolvimento é: " + media);}
+    </script>
+    
+</body>
+</html>

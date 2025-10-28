@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calcular 15%</title>
+    <link rel="stylesheet" href="./pag02.css">
+</head>
+<body>
+    <nav>
+        <a href="./index.html" class="desafio">pagina inicial</a>
+        <a href="./pag03.html" class="desafio">Algoritmo 2</a>
+        <a href="./pag04.html" class="desafio">Algoritmo 3</a>
+        <a href="./pag05.html" class="desafio">Algoritmo 4</a>
+        <a href="./pag06.html" class="desafio">Algoritmo 5</a>
+    
+    </nav>
+    <button onclick="clique()">inicia</button>
+ <script>
+    function clique(){
+let nome = prompt("Olá seja bem-vindo, digite seu nome")
+ // 1) Solicita o preço do produto
+ let preco = Number(prompt("Digite o preço do produto em reais:"));
+  // 2) Calcula o desconto de 15%
+  let desconto = preco * 0.15;
+  let precoFinal = preco - desconto;
+   // 3) Mostra o valor final
+ alert("O valor final com 15% de desconto é: R$ " + precoFinal);
+ alert("muito obrigado pela escolha dos calculos kairos")}
+
+
+ </script>
+
+
+
+
+    
+</body>
+</html>
